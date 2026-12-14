@@ -1,10 +1,11 @@
-# Kurt USA — Maqueta #2 (Concepto v3 "Prevention")
+# Kurt USA — Maqueta de Rediseño #2 de 3 (Concepto v3 "Prevention")
 
-> **Vista previa en vivo (Vercel):** [https://kurtusa-2.vercel.app](https://kurtusa-2.vercel.app)
+> **Vista previa en vivo (Vercel):** [https://kurtusa-2.vercel.app](https://kurtusa-2.vercel.app)  
+> **Sitio web original:** [https://www.kurtusa.com/](https://www.kurtusa.com/)
 
-Este repositorio forma parte de una serie de **maquetas interactivas de rediseño UI/UX** para **Kurt USA** (equipamiento táctico K9, trajes y mangas de protección hechos a mano en San Antonio, TX).
+Este repositorio contiene una **maqueta interactiva de rediseño UI/UX** para el sitio web **[https://www.kurtusa.com/](https://www.kurtusa.com/)** (equipamiento táctico K9, trajes y mangas de protección hechos a mano en San Antonio, TX).
 
-**Esta es la Maqueta #2 (`KURTUSA-2`)**, correspondiente al concepto **v3 "Prevention"**: una propuesta visual de comercio protector de alto contraste con tipografía condensada/ancha variable, la cinta tejida negra con tipografía amarilla como elemento de marca y narrativa interactiva impulsada por scroll.
+**Esta es la maqueta #2 de 3 propuestas de rediseño (`KURTUSA-2`)**, basada en el concepto **v3 "Prevention"**: una propuesta visual de comercio protector de alto contraste con tipografía condensada/ancha variable, la cinta tejida negra con tipografía amarilla como elemento de marca y narrativa interactiva impulsada por scroll.
 
 ---
 
